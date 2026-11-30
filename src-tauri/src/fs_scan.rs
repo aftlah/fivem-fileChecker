@@ -450,9 +450,30 @@ fn is_skipped_dir(name: &std::ffi::OsStr) -> bool {
         .any(|skip| name.eq_ignore_ascii_case(skip))
 }
 
-/// Folders FiveM fills with its own scripts: the FxDK (citizen/sdk) and the browser
-/// components CEF downloads into data/nui-storage (e.g. WasmTtsEngine).
-const OFFICIAL_SCRIPT_DIRS: [&str; 2] = ["citizen/sdk", "data/nui-storage"];
+/// Folders FiveM fills with its own scripts: the FxDK (citizen/sdk). Skipped entirely.
+const OFFICIAL_SCRIPT_DIRS: [&str; 1] = ["citizen/sdk"];
+
+/// Browser components CEF downloads into data/nui-storage (e.g. WasmTtsEngine) are
+/// plain .js files. Only .js is ignored there; .lua/.luac/.asi are still reported.
+const NUI_STORAGE_DIR: &str = "data/nui-storage";
+
+fn is_nui_storage_js(root: &Path, file: &Path) -> bool {
+    let is_js = file
+        .extension()
+        .and_then(|ext| ext.to_str())
+        .map(|ext| ext.eq_ignore_ascii_case("js"))
+        .unwrap_or(false);
+    if !is_js {
+        return false;
+    }
+
+    file.strip_prefix(root)
+        .map(|relative| {
+            let relative = relative.to_string_lossy().replace('\\', "/").to_ascii_lowercase();
+            relative.starts_with(&format!("{NUI_STORAGE_DIR}/"))
+        })
+        .unwrap_or(false)
+}
 
 fn is_official_script_dir(root: &Path, dir: &Path) -> bool {
     dir.strip_prefix(root)
@@ -502,7 +523,7 @@ fn find_extra_scripts(root: &Path, max: usize) -> Vec<String> {
                 continue;
             }
 
-            if !path.is_file() || !is_script_file(&path) {
+            if !path.is_file() || !is_script_file(&path) || is_nui_storage_js(root, &path) {
                 continue;
             }
 
@@ -673,11 +694,20 @@ mod tests {
         fs::write(sdk.join("index.js"), b"js").unwrap();
         fs::write(nui.join("bindings_main.js"), b"js").unwrap();
         fs::write(dir.join("data").join("loader.lua"), b"lua").unwrap();
+        fs::write(nui.join("hidden.lua"), b"lua").unwrap();
+        fs::write(nui.join("hidden.asi"), b"asi").unwrap();
 
         let files = find_extra_scripts(&dir, 80);
         let _ = fs::remove_dir_all(&dir);
 
-        assert_eq!(files, vec!["data/loader.lua".to_string()]);
+        assert_eq!(
+            files,
+            vec![
+                "data/loader.lua".to_string(),
+                "data/nui-storage/WasmTtsEngine/1/hidden.asi".to_string(),
+                "data/nui-storage/WasmTtsEngine/1/hidden.lua".to_string(),
+            ]
+        );
     }
 
     #[test]
