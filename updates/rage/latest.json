@@ -1,11 +1,11 @@
 {
-  "version": "1.1.3",
-  "notes": "Extra Scripts scan no longer flags the .js files FiveM downloads into data/nui-storage (text-to-speech engine), while .lua, .luac and .asi files placed there are still reported.",
-  "pub_date": "2026-11-30T16:58:37.560Z",
+  "version": "1.1.4",
+  "notes": "DTF File Scanner has a new logo and app icon.",
+  "pub_date": "2026-11-30T17:09:24.976Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcFFTdnZCWmFOVVY3K252dVhuTDdOVXMzMnVqQnVLM3lqUWZxSlFpV2JhcWxGT1NOSWRoN044M1gyQkVvVCtGRnZ5VFhHbVl5K1BuanBlMW9ISnd6eGFwWWYwdHZzV0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU3OTE3CWZpbGU6UkFHRSBGaWxlIFNjYW5uZXJfMS4xLjNfeDY0LXNldHVwLmV4ZQpudjV1Qlh4VGRYbE54YTBKQWE0QzJDM1ZGQkV3S0hLVHBYM1FHUjd5UDQxSTBPOVoxaERGWDNHSmJLdFlHcW10M2pLY2JWcmhDSXNEOWN3NFJtV21EQT09Cg==",
-      "url": "https://github.com/aftlah/fivem-fileChecker/releases/download/v1.1.3/RAGE.File.Scanner_1.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcFFTdnZCWmFOVWQwVW1sWkxjTzVhRUtGQUZGYzNDbm8rVElkQStERkNSL3lNTXdDWmZSWDBoVmYzcFVvb0phTXJWb0l4VjI5NHRkSEdQRGRwR1dPanJlZnJmWmNlUlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4NTY0CWZpbGU6UkFHRSBGaWxlIFNjYW5uZXJfMS4xLjRfeDY0LXNldHVwLmV4ZQpPWXFPUC8vcTVCeUtxTjVVbi9pNHRSdlZUOFlwR3dIMk5NNjBhT1JkQ2lNTFdEVk43R0NreHpHVUMvSEIrV21RbUo5cHhmTnBON1ZtWmM4eWlZRUpCZz09Cg==",
+      "url": "https://github.com/aftlah/fivem-fileChecker/releases/download/v1.1.4/RAGE.File.Scanner_1.1.4_x64-setup.exe"
     }
   }
 }
