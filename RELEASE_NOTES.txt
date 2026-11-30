@@ -1,1 +1,1 @@
-Scans now detect modified player tuning files (playerinfo.ymt) such as near-infinite sprint stamina, no vehicle collision damage and unlimited swimming, even inside renamed or nested RPF archives.
+Extra Scripts scan no longer flags the .js files FiveM downloads into data/nui-storage (text-to-speech engine), while .lua, .luac and .asi files placed there are still reported.
