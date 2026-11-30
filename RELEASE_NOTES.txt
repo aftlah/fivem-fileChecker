@@ -1,1 +1,1 @@
-Extra Scripts scan no longer flags the .js files FiveM downloads into data/nui-storage (text-to-speech engine), while .lua, .luac and .asi files placed there are still reported.
+DTF File Scanner has a new logo and app icon.
