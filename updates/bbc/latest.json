@@ -1,11 +1,11 @@
 {
-  "version": "1.1.2",
-  "notes": "Scans now detect modified player tuning files (playerinfo.ymt) such as near-infinite sprint stamina, no vehicle collision damage and unlimited swimming, even inside renamed or nested RPF archives.",
-  "pub_date": "2026-11-05T12:56:12.132Z",
+  "version": "1.1.3",
+  "notes": "Extra Scripts scan no longer flags the .js files FiveM downloads into data/nui-storage (text-to-speech engine), while .lua, .luac and .asi files placed there are still reported.",
+  "pub_date": "2026-11-30T16:56:34.172Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcFFTdnZCWmFOVWZaMEZzNVZmWHMySi82bWdiKzJmWVZSKy85SitZYTl0bVhFcXp2S2c2TmFON3Rsak5ZY2VpaWtMdFhsL1ovZEN0ZFBtWHRzOXEvT2RMcTQ0ZnZRMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODgzMzcxCWZpbGU6QkJDIEZpbGUgU2Nhbm5lcl8xLjEuMl94NjQtc2V0dXAuZXhlCnB1b0pPTGxsM0kxU3dJK3pzMVVGOGRub05KTE1nRitKbzBxZGxZcStQZisxZVJNdFIrZWxTZ0FOMVN0eURiRGhVOW42MFpwTGlMY0J5eWh5SGFoOUR3PT0K",
-      "url": "https://github.com/aftlah/fivem-fileChecker/releases/download/v1.1.2/BBC.File.Scanner_1.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcFFTdnZCWmFOVVhKbkdEM2lNUW83QTNZQlpjTGhydEJRK1I4clVMQU5ic3pQOGZYVm5BcWltbUFSVytwenR5cmhjWVl0TGt3dU5odlZSa0RqMitVSDBNZ0ZtOW5rSkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU3NzkzCWZpbGU6QkJDIEZpbGUgU2Nhbm5lcl8xLjEuM194NjQtc2V0dXAuZXhlCnk4NlFLSkd4UEdzV0RDRmlxMitOYTcvQzNtcEZoV2dNMFhNakprODdEdE1WYVc4YzZFZ1prOFMxcXQrbmFsdlYrSkZHS1cwMzl5L3pBVGRkZkdZYUNRPT0K",
+      "url": "https://github.com/aftlah/fivem-fileChecker/releases/download/v1.1.3/BBC.File.Scanner_1.1.3_x64-setup.exe"
     }
   }
 }
